@@ -1,5 +1,5 @@
 context:
-  version: "5.9.0"
+  version: "6.1.1"
 
 package:
   name: skim
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/skim-rs/skim/archive/v${{ version }}.tar.gz
-  sha256: ef0a254a8bdf5ffc52dd5ebf909e7ed0498976b445dfadb8c412c29c1279baed
+  sha256: 4626d56e875d0b59da75e8e8e32eced4bd72b7684e3f50fc821c376668d90d5a
 
 build:
   number: 0
